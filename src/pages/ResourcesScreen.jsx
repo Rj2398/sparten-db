@@ -4,6 +4,7 @@ import Header from '../component/Header';
 import Footer from '../component/Footer';
 import { useDispatch, useSelector } from 'react-redux';
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL;
+const fallbackResourceImages = [image1, image2, image3];
 
 import Content from '../assets/images/resourceScreen/Content.jpg';
 import puzzle from '../assets/images/resourceScreen/puzzle.png';
@@ -28,8 +29,8 @@ import downloadIcon from "../assets/images/resourceScreen/download-icon.png"
 // import faqData from "../assets/faqData.json";
 import { Link } from 'react-router-dom';
 
-// import cmmcPdf from "../assets/pdfs/cmmc-2.0-explained.pdf";
-// import resourcesPdf from "../assets/pdfs/free-templates-resources.pdf";
+import cmmcPdf from "../assets/pdfs/cmmc-2.0-explained.pdf";
+import resourcesPdf from "../assets/pdfs/free-templates-resources.pdf";
 import { getFaqData, resourceScreenData } from '../redux/slices/homeSlice';
 // import nistExcel from "/files/NIST-800-171-Security-Requirements-2.xlsx";
 
@@ -69,8 +70,40 @@ export default function ResourceScreen() {
   //   document.body.removeChild(link);
   // };
 
-  const downloadFile = (fileUrl) => {
-    window.open(fileUrl, "_blank");
+  const downloadFile = (fileUrl, fileName) => {
+    const isOffline = !navigator.onLine;
+
+    if (isOffline && fileUrl) {
+      console.log(`[Offline Download] Attempting local fallback for: ${fileUrl}`);
+      let localPath = "";
+      let downloadName = fileName || "download.pdf";
+
+      if (fileUrl.includes("CMMC") || fileUrl.includes("explained") || fileUrl.includes("Explained")) {
+        localPath = cmmcPdf;
+        downloadName = "CMMC-2.0-Explained.pdf";
+      } else if (fileUrl.includes("Free") || fileUrl.includes("Templates") || fileUrl.includes("templates")) {
+        localPath = resourcesPdf;
+        downloadName = "Free-Templates-Resources.pdf";
+      } else if (fileUrl.includes("NIST") || fileUrl.includes(".xlsx") || fileUrl.includes("Checklist")) {
+        localPath = "/files/NIST-800-171-Security-Requirements-2.xlsx";
+        downloadName = "NIST-800-171-Security-Requirements-2.xlsx";
+      }
+
+      if (localPath) {
+        const link = document.createElement("a");
+        link.href = localPath;
+        link.download = downloadName;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        return;
+      }
+    }
+
+    // Default online behavior
+    if (fileUrl) {
+      window.open(fileUrl, "_blank");
+    }
   };
 
   const engagements = [tv, hotspot, key, doc, medal, people];
@@ -475,7 +508,14 @@ export default function ResourceScreen() {
               <div className="recognition-item-card" key={index}>
                 <div className="recognition-image-wrapper">
                   {/* Replace src with your dynamic image asset reference path variable later */}
-                  <img src={`${IMAGE_URL}/${item?.image}`} alt="Veterans Institute for Procurement - Certificate of Achievement" />
+                  <img 
+                    src={(item?.image && item.image.startsWith('http')) ? encodeURI(item.image) : ((IMAGE_URL && item?.image) ? encodeURI(`${IMAGE_URL}/${item.image}`) : fallbackResourceImages[index % fallbackResourceImages.length])} 
+                    onError={(e) => {
+                      e.target.onerror = null;
+                      e.target.src = fallbackResourceImages[index % fallbackResourceImages.length];
+                    }}
+                    alt="Veterans Institute for Procurement - Certificate of Achievement" 
+                  />
                 </div>
                 <h3 className="recognition-card-title">
                   {item?.title}

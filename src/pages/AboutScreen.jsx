@@ -4,6 +4,7 @@ import Footer from "../component/Footer";
 import { useDispatch, useSelector } from "react-redux";
 import "../assets/css/aboutScreen.css";
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL;
+const fallbackLeaderImages = [leaderImg1, leaderImg2, leaderImg3];
 
 // --- FIGMA EXPORT IMAGE PATH PLACEHOLDERS ---
 import leaderImg1 from "../assets/images/aboutScreen/leaderImg1.png";
@@ -176,7 +177,15 @@ const AboutScreen = () => {
 
                   {/* Photo Frame Container with Absolute Bottom Gradient Blend Overlay */}
                   <div className="leader-image-container">
-                    <img src={`${IMAGE_URL}/${member?.image}`} alt={member?.title} className="leader-photo" />
+                    <img 
+                      src={(member?.image && member.image.startsWith('http')) ? encodeURI(member.image) : ((IMAGE_URL && member?.image) ? encodeURI(`${IMAGE_URL}/${member.image}`) : fallbackLeaderImages[idx % fallbackLeaderImages.length])} 
+                      onError={(e) => {
+                        e.target.onerror = null;
+                        e.target.src = fallbackLeaderImages[idx % fallbackLeaderImages.length];
+                      }}
+                      alt={member?.title} 
+                      className="leader-photo" 
+                    />
                     {/* The crucial blending element layer */}
                     <div className="leader-fade-overlay" />
                   </div>

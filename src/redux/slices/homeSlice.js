@@ -1,7 +1,7 @@
 import {createSlice, createAsyncThunk} from "@reduxjs/toolkit";
 import * as api from "../api.js";
 import {toast} from "react-toastify";
-import { getCache, setCache } from "../../db.js";
+import { getCache, setCache, queuePost } from "../../db.js";
 
 // -------------------------faq---------------------
 
@@ -19,7 +19,7 @@ export const getFaqData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setFaqDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync faqs data, keeping local cache:", error);
         return rejectWithValue(
@@ -43,7 +43,7 @@ export const getContactScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setContactScreenDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync contact data, keeping local cache:", error);
         return rejectWithValue(
@@ -57,9 +57,24 @@ export const postContactScreenData = createAsyncThunk(
     "/home/postContactScreenData",
     async (formData, { rejectWithValue }) => {
       try {
+        // If device is offline, queue immediately
+        if (!navigator.onLine) {
+          console.warn("[Network Sync] Browser is offline. Storing form submission locally.");
+          await queuePost("/contact/submit", formData);
+          return { success: true, message: "You are offline. Your inquiry has been saved and will be sent automatically when connection is restored.", offlineQueued: true };
+        }
+
         const response = await api.postContactScreenData(formData);
         return response.data;
       } catch (error) {
+        // Queue request if server is down or unreachable (network error)
+        const isNetworkError = !error.response && (error.code === 'ERR_NETWORK' || error.message === 'Network Error');
+        if (isNetworkError) {
+          console.warn("[Network Sync] Server is unreachable. Storing form submission locally.");
+          await queuePost("/contact/submit", formData);
+          return { success: true, message: "Server connection failed. Your inquiry has been saved and will be sent automatically when connection is restored.", offlineQueued: true };
+        }
+
         return rejectWithValue(
           error.response?.data || { message: error.message },
         );
@@ -81,7 +96,7 @@ export const aboutScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.aboutScreenDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync about data, keeping local cache:", error);
         return rejectWithValue(
@@ -105,7 +120,7 @@ export const resourceScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.resourceScreenDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync resource data, keeping local cache:", error);
         return rejectWithValue(
@@ -129,7 +144,7 @@ export const homeScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.homeScreenDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync home data, keeping local cache:", error);
         return rejectWithValue(

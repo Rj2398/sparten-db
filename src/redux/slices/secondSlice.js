@@ -17,7 +17,7 @@ export const cmmcScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setCmmcDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync cmmc data, keeping local cache:", error);
         return rejectWithValue(
@@ -41,7 +41,7 @@ export const industryScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setIndustryDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync industry data, keeping local cache:", error);
         return rejectWithValue(
@@ -65,7 +65,7 @@ export const approachScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setApproachDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync approach data, keeping local cache:", error);
         return rejectWithValue(
@@ -89,7 +89,7 @@ export const approachScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setComplianceDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync compliance data, keeping local cache:", error);
         return rejectWithValue(
@@ -113,7 +113,7 @@ export const approachScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setBlogDetailsFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn(`[API Sync] Failed to sync blog details for ID ${id}, keeping local cache:`, error);
         return rejectWithValue(
@@ -137,7 +137,7 @@ export const approachScreenData = createAsyncThunk(
         if (fresh) {
           dispatch(homeSlice.actions.setFooterDataFromCache(fresh));
         }
-        return response.data;
+        return fresh || response.data;
       } catch (error) {
         console.warn("[API Sync] Failed to sync footer data, keeping local cache:", error);
         return rejectWithValue(

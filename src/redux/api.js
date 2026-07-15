@@ -45,6 +45,12 @@ export const API = axios.create({
 API.interceptors.response.use(
     (response) => response, 
     (error) => {
+      // If there is no response from the server, it is a network-level connection failure (offline / server down)
+      if (!error?.response) {
+        console.warn("[Network Error] Unreachable API endpoint:", error?.config?.url || "unknown");
+        return Promise.reject(error);
+      }
+
       // Extract standard error message from backend if available
       const serverMessage = error?.response?.data?.message || "Something went wrong. Please try again.";
   

@@ -23,6 +23,10 @@ db.version(1).stores({
   api_cache: 'key' // key-value table: key is endpoint/query key, value contains the cached payload
 });
 
+db.version(2).stores({
+  post_queue: '++id' // offline POST queue with auto-incrementing ID
+});
+
 // Dictionary of seed data
 const seedData = {
   faqs: faqsData,
@@ -95,5 +99,49 @@ export async function setCache(key, data) {
     });
   } catch (error) {
     console.error(`[DB Cache] Failed to write key "${key}":`, error);
+  }
+}
+
+/**
+ * Adds a POST request payload to the offline queue.
+ * @param {string} url - The target endpoint URL
+ * @param {any} data - The payload payload data
+ */
+export async function queuePost(url, data) {
+  try {
+    await db.post_queue.add({
+      url,
+      data,
+      timestamp: Date.now()
+    });
+    console.log(`[DB Queue] Queued POST request to ${url}`);
+  } catch (error) {
+    console.error('[DB Queue] Failed to queue POST request:', error);
+  }
+}
+
+/**
+ * Retrieves all currently queued POST requests.
+ * @returns {Promise<Array>} List of queued requests
+ */
+export async function getQueuedPosts() {
+  try {
+    return await db.post_queue.toArray();
+  } catch (error) {
+    console.error('[DB Queue] Failed to retrieve queued POST requests:', error);
+    return [];
+  }
+}
+
+/**
+ * Removes a POST request from the offline queue.
+ * @param {number} id - The primary key ID of the queued item
+ */
+export async function dequeuePost(id) {
+  try {
+    await db.post_queue.delete(id);
+    console.log(`[DB Queue] Dequeued POST request ${id}`);
+  } catch (error) {
+    console.error(`[DB Queue] Failed to dequeue POST request ${id}:`, error);
   }
 }

@@ -15,6 +15,7 @@ import relatedImg3 from "../assets/images/blogScreen/BlogThumbnail2.jpg";
 import { getBlogDetails } from "../redux/slices/secondSlice";
 
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL; 
+const fallbackRelatedImages = [relatedImg1, relatedImg2, relatedImg3];
 
 const BlogScreen = () => {
  
@@ -105,7 +106,14 @@ const BlogScreen = () => {
                     <article className="blog-article">
                         <div className="article-meta">
                             <div className="blog-hero-image">
-                                <img src={`${IMAGE_URL}/${blogDetails?.currentArticle?.image}` || heroImage} alt="Microsoft 365 Security" />
+                                <img 
+                                  src={(blogDetails?.currentArticle?.image && blogDetails.currentArticle.image.startsWith('http')) ? encodeURI(blogDetails.currentArticle.image) : ((IMAGE_URL && blogDetails?.currentArticle?.image) ? encodeURI(`${IMAGE_URL}/${blogDetails.currentArticle.image}`) : heroImage)} 
+                                  onError={(e) => {
+                                    e.target.onerror = null;
+                                    e.target.src = heroImage;
+                                  }}
+                                  alt="Microsoft 365 Security" 
+                                />
                             </div>
                             <span className="article-date">{blogDetails?.currentArticle?.date}</span>
                         </div>
@@ -167,7 +175,14 @@ const BlogScreen = () => {
                             {(blogDetails?.relatedArticles)?.map((item, index) => (
                                 <div key={index} className="related-card">
                                     <div className="related-card-image">
-                                        <img src={`${IMAGE_URL}/${item?.image}`} alt={item.title} />
+                                        <img 
+                                          src={(item?.image && item.image.startsWith('http')) ? encodeURI(item.image) : ((IMAGE_URL && item?.image) ? encodeURI(`${IMAGE_URL}/${item.image}`) : fallbackRelatedImages[index % fallbackRelatedImages.length])} 
+                                          onError={(e) => {
+                                            e.target.onerror = null;
+                                            e.target.src = fallbackRelatedImages[index % fallbackRelatedImages.length];
+                                          }}
+                                          alt={item.title} 
+                                        />
                                     </div>
                                     <div className="related-card-content">
                                         <h3 className="related-card-title">{item.title}</h3>

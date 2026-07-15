@@ -20,6 +20,13 @@ import { Link } from "react-router-dom";
 import { industryScreenData } from "../redux/slices/secondSlice";
 
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL;
+const fallbackIndustryImages = [
+  industryImg1,
+  industryImg2,
+  industryImg3,
+  industryImg4,
+  industryImg5
+];
 
 const IndustriesScreen = () => {
 
@@ -180,7 +187,15 @@ const IndustriesScreen = () => {
                   {/* Image Column */}
                   <div className="col-lg-6">
                     <div className="sector-image-block">
-                      <img src={sec?.image} alt={sec?.title} className="sector-display-img" />
+                      <img 
+                        src={(sec?.image && sec.image.startsWith('http')) ? encodeURI(sec.image) : ((IMAGE_URL && sec?.image) ? encodeURI(`${IMAGE_URL}/${sec.image}`) : fallbackIndustryImages[idx % fallbackIndustryImages.length])} 
+                        onError={(e) => {
+                          e.target.onerror = null;
+                          e.target.src = fallbackIndustryImages[idx % fallbackIndustryImages.length];
+                        }}
+                        alt={sec?.title} 
+                        className="sector-display-img" 
+                      />
                     </div>
                   </div>
 

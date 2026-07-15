@@ -25,7 +25,12 @@ import icon16 from "../assets/images/home/icon16.png";
 import icon17 from "../assets/images/home/icon17.png";
 
 import { getFaqData, homeScreenData } from '../redux/slices/homeSlice'
+import blogThumb1 from "../assets/images/blogScreen/BlogThumbnail1.jpg";
+import blogThumb2 from "../assets/images/blogScreen/BlogThumbnail.jpg";
+import blogThumb3 from "../assets/images/blogScreen/BlogThumbnail2.jpg";
+
 const IMAGE_URL = import.meta.env.VITE_IMAGE_URL;
+const fallbackBlogThumbs = [blogThumb1, blogThumb2, blogThumb3];
 
 const HomeScreen = () => {
 
@@ -105,7 +110,7 @@ const HomeScreen = () => {
 
       <section className="hero"
         style={{
-          backgroundImage: `linear-gradient(rgba(10, 15, 30, 0.5), rgba(5, 10, 20, 0.6)), url(${homeData?.hero?.backgroundImage ? `${IMAGE_URL}/${homeData.hero.backgroundImage}` : "/images/hero-banner-bg.svg"})`,
+          backgroundImage: `linear-gradient(rgba(10, 15, 30, 0.5), rgba(5, 10, 20, 0.6)), url(${(homeData?.hero?.backgroundImage && homeData.hero.backgroundImage.startsWith('http')) ? encodeURI(homeData.hero.backgroundImage) : ((IMAGE_URL && homeData?.hero?.backgroundImage) ? encodeURI(`${IMAGE_URL}/${homeData.hero.backgroundImage}`) : "/images/hero-banner-bg.svg")})`,
           backgroundRepeat: 'no-repeat',
           backgroundPosition: 'center center',
           backgroundSize: 'cover'
@@ -234,7 +239,7 @@ const HomeScreen = () => {
 
         <div className="risk-right-grid">
           {(homeData?.timeSection?.content)?.map((item, index) => (
-                      <div className="risk-card">
+                      <div className="risk-card" key={index}>
                       <span className="risk-num">{item?.title}</span>
                       <h4>{item?.description}</h4>
                     </div>
@@ -613,7 +618,7 @@ const HomeScreen = () => {
         <div className="industry-cards-row">
           {
             (homeData?.industries?.cards)?.map((item, index) => (
-              <div className="industry-image-box" style={{ backgroundImage: `url(${item?.image ? `${IMAGE_URL}/${item?.image}` : fallbackImages[index]})` }} key={index}>
+              <div className="industry-image-box" style={{ backgroundImage: `url(${(item?.image && item.image.startsWith('http')) ? encodeURI(item.image) : ((IMAGE_URL && item?.image) ? encodeURI(`${IMAGE_URL}/${item.image}`) : fallbackImages[index])})` }} key={index}>
                 {/* {console.log("11111111", `${IMAGE_URL}/${item?.image}`)} */}
                 <span className="ind-num">0{index + 1}</span>
                 <h3>{item?.title}</h3>
@@ -652,7 +657,14 @@ const HomeScreen = () => {
           {(homeData?.resources?.cards)?.map((item, index) => (
             <div className="resource-card" key={item?.id}>
               <div className="res-img-box">
-                <img src={item?.image}/>
+                <img 
+                  src={(item?.image && item.image.startsWith('http')) ? encodeURI(item.image) : ((IMAGE_URL && item?.image) ? encodeURI(`${IMAGE_URL}/${item.image}`) : fallbackBlogThumbs[index % fallbackBlogThumbs.length])} 
+                  onError={(e) => {
+                    e.target.onerror = null;
+                    e.target.src = fallbackBlogThumbs[index % fallbackBlogThumbs.length];
+                  }}
+                  alt={item?.title}
+                />
               </div>
               <h3>{item?.title}</h3>
               <div className="res-meta">
