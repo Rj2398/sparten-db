@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "data": {
+    "emails": [
+      "spartanconsults@spartan-cs.com",
+      "rwarren@spartan-cs.com",
+      "tfinch@spartan-cs.com"
+    ],
+    "location": "Albuquerque, USA"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "success": true,
+  "data": {
+    "hero": {
+      "backgroundImage": "uploads/1781779101_hero.svg",
+      "badgeTag": "CMMC 2.0 · DFARS · NIST 800-171",
+      "title": "Audit-Ready CMMC 2.0 & NIST Compliance in 8-12 Weeks",
+      "subtext": "Helping Federal Contractors & Subcontractors secure systems, implement compliance\r\ncontrols and prepare for audit readiness."
+    },
+    "statsBanner": {
+      "heading": "From Strategic Assessments to full operational execution, Spartan transforms compliance requirements into measurable security systems that preserve revenue, contracts and competitive positioning.",
+      "stats": [
+        {
+          "value": "30+",
+          "label": "Years Experience"
+        },
+        {
+          "value": "BG (Ret.)",
+          "label": "Leadership"
+        },
+        {
+          "value": "100%",
+          "label": "audit"
+        },
+        {
+          "value": "CMMC 2.0",
+          "label": "Specialists"
+        }
+      ]
+    },
+    "solution": {
+      "title": "Spartan Builds Security Systems that Perform",
+      "cards": [
+        {
+          "title": "CMMC 2.0 Compliance Training",
+          "description": "Structured cybersecurity learning programs designed to help organizations meet CMMC 2.0 compliance requirements through guided modules and assessments."
+        },
+        {
+          "title": "Security Awareness & Workforce Readiness",
+          "description": "Interactive LMS-based training that equips teams with practical cybersecurity knowledge, policy awareness, and secure operational practices."
+        },
+        {
+          "title": "Audit Preparation & Evidence Readiness",
+          "description": "Training solutions focused on preparing organizations for federal audits with compliance-focused learning, documentation awareness, and readiness tracking."
+        },
+        {
+          "title": "Certification-Driven Learning Platform",
+          "description": "Centralized LMS experience with role-based learning, progress tracking, quizzes, and certification workflows to validate cybersecurity training completion."
+        }
+      ]
+    },
+    "whoWeAre": {
+      "title": "Compliance is not a Checklist. It's a Strategic Security System.",
+      "checklist": [
+        {
+          "title": "Military precision in execution"
+        },
+        {
+          "title": "Governance-first strategy"
+        },
+        {
+          "title": "Operational compliance systems"
+        },
+        {
+          "title": "Audit preparedness from day one"
+        },
+        {
+          "title": "Long-term resilience and oversight"
+        }
+      ],
+      "topIntroText": "Spartan was built to help federal contractors transform compliance requirements into operational security environments. Under Raphael Warren's leadership, Spartan delivers governance-first cybersecurity systems that align policy, execution and evidence.",
+      "founderCard": {
+        "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781874862_image9.png",
+        "quote": "Real compliance is operational. It produces evidence, withstands audits and protects the contracts our clients have fought to win.",
+        "name": "Raphael Warren",
+        "title": "Founder & CEO | Brigadier General (Ret.)"
+      }
+    },
+    "timeSection": {
+      "title": "Delayed Compliance can Cost You Contracts",
+      "subtitle": "Federal cybersecurity regulations continue to tighten. Contractors who fail to secure systems, implement controls and prepare for audits risk losing contract eligibility, revenue and market trust.",
+      "content": [
+        {
+          "title": "Risk 01",
+          "description": "Failed assessments"
+        },
+        {
+          "title": "Risk 02",
+          "description": "Contract disqualification"
+        },
+        {
+          "title": "Risk 03",
+          "description": "Revenue disruption"
+        },
+        {
+          "title": "Risk 04",
+          "description": "Security vulnerabilities"
+        },
+        {
+          "title": "Risk 05",
+          "description": "Weak Microsoft 365 configurations"
+        },
+        {
+          "title": "Risk 06",
+          "description": "Incomplete evidence systems"
+        }
+      ]
+    },
+    "industries": {
+      "title": "Built for Federal Contractors Across Critical Industries",
+      "description": "Spartan partners with federal contractors and subcontractors across high-stakes industries where cybersecurity compliance, operational resilience and contract eligibility are critical to long-term success.",
+      "cards": [
+        {
+          "title": "Defense Contractors",
+          "description": "Supporting prime and subcontractors with CMMC 2.0 readiness, security controls and contract protection.",
+          "image": "uploads/1781782717_built-1.svg"
+        },
+        {
+          "title": "Aerospace & Aviation",
+          "description": "Strengthening cybersecurity governance for organizations operating within sensitive federal and defense ecosystems.",
+          "image": "uploads/1781782717_built-2.svg"
+        },
+        {
+          "title": "Government Subcontractors",
+          "description": "Providing scalable compliance systems for organizations seeking to retain or expand federal partnerships.",
+          "image": "uploads/1781782717_built-3.svg"
+        }
+      ]
+    },
+    "resources": {
+      "title": "Compliance Intelligence that Keeps You Ahead",
+      "description": "Briefings, guides and tactical playbooks for federal contractors.",
+      "cards": [
+        {
+          "id": "2362",
+          "slug": "cmmc-20-readiness-guide-test123",
+          "title": "CMMC 2.0 Readiness Guide",
+          "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781773981_Blog Thumbnail.png",
+          "date": "Jul 5, 2025"
+        },
+        {
+          "id": "7433",
+          "slug": "microsoft-365-security-checklist",
+          "title": "Microsoft 365 Security Checklist",
+          "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781774233_Blog Thumbnail (1).png",
+          "date": "Mar 12, 2025"
+        },
+        {
+          "id": "2719",
+          "slug": "federal-compliance-updates-test123",
+          "title": "Federal Compliance Updates",
+          "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781774233_Blog Thumbnail (2).png",
+          "date": "Mar 05, 2025"
+        }
+      ]
+    }
+  }
+}

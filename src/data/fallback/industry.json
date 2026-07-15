@@ -1,0 +1,87 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "industry_sec_heading": "Built for Federal Contractors across critical industries.",
+    "industry_sec_paragraph": "From prime defense contractors to specialized R&D labs - our compliance program\r\nadapts to your contract portfolio.",
+    "industry_sec_serve_heading": "Federal compliance environments, end to end.",
+    "industry_sec_content": [
+      {
+        "title": "DoD Prime Contractors",
+        "description": "Direct contract holders managing CUI."
+      },
+      {
+        "title": "Subcontractors",
+        "description": "Tier-2 and Tier-3 supply chain partners."
+      },
+      {
+        "title": "Cloud & MSP Providers",
+        "description": "Service providers in\r\nthe DIB."
+      },
+      {
+        "title": "Federal Civilian Agencies",
+        "description": "NIST 800-53 and FISMA aligned."
+      }
+    ],
+    "industry_sec_vertical_content": "Tailored to your sector's specific demands.",
+    "industry_sec_card_content": [
+      {
+        "title": "Construction & Federal Infrastructure",
+        "description": "General contractors, design-build firms and AEC teams delivering federal, MILCON and critical infrastructure projects.",
+        "points": [
+          "CUI protection for site plans, BIM/CAD and project schedules",
+          "Subcontractor and trade partner flowdown management",
+          "Field device and mobile workforce hardening (tablets, BYOD)"
+        ],
+        "image": "https://spartanlms.tgastaging.com/spartan_cms/industry_cards/1781789313_Content (8).png",
+        "imageRight": "1"
+      },
+      {
+        "title": "Defense & Aerospace",
+        "description": "Prime and subcontractor support across DoD weapon systems and platforms.",
+        "points": [
+          "CUI segmentation across engineering data",
+          "ITAR-aligned access controls",
+          "Subcontractor flowdown management"
+        ],
+        "image": "https://spartanlms.tgastaging.com/spartan_cms/industry_cards/1781789313_Content (9).png",
+        "imageRight": "0"
+      },
+      {
+        "title": "Aviation & Logistics",
+        "description": "Supply chain and logistics partners moving CUI across the DIB.",
+        "points": [
+          "Logistics data protection",
+          "Multi-site compliance posture",
+          "Vendor risk management"
+        ],
+        "image": "https://spartanlms.tgastaging.com/spartan_cms/industry_cards/1781789313_Content (10).png",
+        "imageRight": "1"
+      },
+      {
+        "title": "Engineering & R&D",
+        "description": "Research Organization handling sensitive controlled technical data.",
+        "points": [
+          "Research enclave architecture",
+          "Lab and BYOD device control",
+          "Export-controlled data handling"
+        ],
+        "image": "https://spartanlms.tgastaging.com/spartan_cms/industry_cards/1781789313_Content (11).png",
+        "imageRight": "0"
+      },
+      {
+        "title": "Advanced Manufacturing",
+        "description": "Precision manufacturers producing\r\ncomponents for DoD and federal supply chains.",
+        "points": [
+          "OT/IT segmentation for shop floors",
+          "CAD and CAM data protection",
+          "Supplier portal hardening"
+        ],
+        "image": "https://spartanlms.tgastaging.com/spartan_cms/industry_cards/1781789313_Content (12).png",
+        "imageRight": "1"
+      }
+    ],
+    "industry_sec_started_heading": "See how we'd structure compliance for your industry.",
+    "industry_sec_started_paragraph": "A 45-minute working session tailored to your contract portfolio."
+  }
+}

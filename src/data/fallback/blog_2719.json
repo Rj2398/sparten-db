@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "data": {
+    "title": "Microsoft 365 Security Checklist",
+    "sub_title": "A practical security roadmap to assess your Microsoft 365 environment, identify hidden vulnerabilities, reduce attack risks, and build a stronger security posture in under 45 minutes.",
+    "currentArticle": {
+      "id": "2719",
+      "slug": "federal-compliance-updates",
+      "image": "uploads/1782468987_Blog Thumbnail (14).png",
+      "title": "Federal Compliance Updates",
+      "date": "Mar 05, 2025",
+      "paragraphs": [
+        "Microsoft 365 has become the foundation of modern business operations, powering communication, collaboration, cloud storage, and productivity across organizations of every size. While the platform offers powerful built-in security capabilities, many businesses operate with default settings or incomplete configurations that can leave critical gaps unnoticed. Cybercriminals increasingly target cloud environments through phishing attacks, credential theft, unauthorized access attempts, and configuration weaknesses that often go undetected until damage has already occurred. Maintaining a secure Microsoft 365 environment requires more than simply enabling features—it demands regular reviews, proactive monitoring, and a structured approach to security.\r",
+        "\r",
+        "As organizations continue adopting remote work and cloud-first strategies, the attack surface expands significantly. Employees connect from multiple devices, access data from different locations, and collaborate with internal teams as well as external partners. While these capabilities improve efficiency and productivity, they can also introduce security risks if controls are not properly configured. Small oversights such as weak access policies, inactive user accounts, or unrestricted sharing settings may create opportunities for attackers to gain access to sensitive systems and business data.\r",
+        "\r",
+        "A comprehensive Microsoft 365 security assessment helps organizations identify hidden vulnerabilities before they become serious threats. Reviewing user access, authentication methods, email protection settings, collaboration permissions, and monitoring tools provides visibility into areas that may require immediate attention. Security is not a one-time setup process—it evolves continuously alongside emerging threats and changing business requirements.\r",
+        "\r",
+        "Many organizations assume Microsoft 365 is fully secure by default; however, effective protection depends heavily on how the environment is configured and maintained. Regular security reviews can help strengthen defenses, improve compliance readiness, reduce operational risk, and ensure business continuity. Taking a proactive approach today can prevent costly incidents tomorrow and create a stronger, more resilient cloud security posture for the future."
+      ]
+    },
+    "relatedArticles": [
+      {
+        "id": "2362",
+        "slug": "cmmc-20-readiness-guide",
+        "image": "uploads/1782468987_Blog Thumbnail (12).png",
+        "title": "CMMC 2.0 Readiness Guide",
+        "date": "Jul 5, 2025"
+      },
+      {
+        "id": "7433",
+        "slug": "microsoft-365-security-checklist",
+        "image": "uploads/1782468987_Blog Thumbnail (13).png",
+        "title": "Microsoft 365 Security Checklist",
+        "date": "Mar 12, 2025"
+      }
+    ]
+  }
+}

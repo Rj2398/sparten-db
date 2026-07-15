@@ -1,0 +1,128 @@
+{
+  "success": true,
+  "data": {
+    "templatesSection": {
+      "mainTitle": "Free templates, ready to use.",
+      "items": [
+        {
+          "id": "cmmc-20-scoping-worksheet",
+          "title": "CMMC 2.0 Scoping Worksheet",
+          "body": "A plain-language overview of CMMC 2.0, who it applies to, and why it matters.",
+          "pdfUrl": "https://spartanlms.tgastaging.com/spartan_cms/pdf/1782123313_CMMC 2.0 Explained.pdf"
+        },
+        {
+          "id": "free-templates-and-resources",
+          "title": "Free Templates and Resources",
+          "body": "Downloadable policy templates and supporting governance materials designed to help organizations understand what a mature cybersecurity program should look like.",
+          "pdfUrl": "https://spartanlms.tgastaging.com/spartan_cms/pdf/1782123313_Free Templates and Resources.pdf"
+        },
+        {
+          "id": "nist-sp-800-171-compliance-checklist",
+          "title": "NIST SP 800-171 Compliance Checklist",
+          "body": "Understand what assessors and auditors are evaluating. This checklist translates the NIST SP 800-171 security requirements into an organized, easy-to-follow format that helps organizations identify gaps, assess readiness, and better prepare for CMMC 2.0 compliance.",
+          "pdfUrl": "https://spartanlms.tgastaging.com/spartan_cms/pdf/1781786137_NIST-800-171-Security-Requirements-2 (1).xlsx"
+        }
+      ]
+    },
+    "awardSection": {
+      "mainTitle": "Awards, certifications and public recognition.",
+      "mainSubtitle": "A snapshot of the certifications, congressional recognitions and industry honors Spartan has received.",
+      "cards": [
+        {
+          "image": "uploads/1781682257_award_0.png",
+          "title": "Veterans Institute for Procurement - Certificate of Achievement"
+        },
+        {
+          "image": "uploads/1781682257_award_1.png",
+          "title": "VIP Grow Program - Recognition Ceremony"
+        },
+        {
+          "image": "uploads/1781682257_award_2.png",
+          "title": "Certificate of Special Congressional Recognition"
+        }
+      ]
+    },
+    "resources": {
+      "mainTitle": "Field notes from the compliance frontline.",
+      "cards": [
+        {
+          "id": "2362",
+          "title": "CMMC 2.0 Readiness Guide",
+          "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781773981_Blog Thumbnail.png",
+          "date": "Jul 5, 2025"
+        },
+        {
+          "id": "7433",
+          "title": "Microsoft 365 Security Checklist",
+          "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781774233_Blog Thumbnail (1).png",
+          "date": "Mar 12, 2025"
+        },
+        {
+          "id": "2719",
+          "title": "Federal Compliance Updates",
+          "image": "https://spartanlms.tgastaging.com/spartan_cms/uploads/1781774233_Blog Thumbnail (2).png",
+          "date": "Mar 05, 2025"
+        }
+      ]
+    },
+    "mediaSection": {
+      "mainTitle": "Outlets, institutions and forums.",
+      "engagements": [
+        {
+          "title": "KOAT Action 7 News",
+          "body": "Cybersecurity incidents, ransomware activity and IT outage analysis"
+        },
+        {
+          "title": "KRQE News 13",
+          "body": "Executive cyber risk, infrastructure disruption and response considerations"
+        },
+        {
+          "title": "Sandia National Laboratories",
+          "body": "Cybersecurity and risk-related presentations"
+        },
+        {
+          "title": "Cybersecurity Podcasts & Forums",
+          "body": "Affiliated with regional and national media organizations"
+        },
+        {
+          "title": "Veterans Institute for Procurement",
+          "body": "Recognized graduate of the VIP Grow training program"
+        },
+        {
+          "title": "Board Advisor - TAC Security",
+          "body": "International cybersecurity firm - governance and executive risk"
+        }
+      ]
+    },
+    "faqSection": {
+      "title": "You Have Questions.We Have Answers.",
+      "items": [
+        {
+          "id": 1,
+          "question": "How long does a typical engagement take?",
+          "answer": "Most clients reach audit-ready posture in 8-12 weeks depending on scope and starting maturity."
+        },
+        {
+          "id": 2,
+          "question": "Do you support C3PAO assessments directly?",
+          "answer": "No. We do not perform C3PAO assessments directly, but we help organizations prepare for and successfully navigate the assessment process."
+        },
+        {
+          "id": 3,
+          "question": "Is Spartan a good fit for subcontractors?",
+          "answer": "Yes. Spartan works with both prime contractors and subcontractors to help them achieve and maintain cybersecurity compliance requirements."
+        },
+        {
+          "id": 4,
+          "question": "What does Spartan deliver after engagement?",
+          "answer": "Spartan delivers documented evidence, remediation plans, compliance artifacts, and readiness support to help organizations achieve and sustain compliance."
+        },
+        {
+          "id": 5,
+          "question": "Do you provide continuous monitoring?",
+          "answer": "Yes. Spartan provides continuous monitoring and ongoing support to help organizations maintain cybersecurity compliance and readiness."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "question": "What is CMMC 2.0?",
+      "answer": "The Cybersecurity Maturity Model Certification (CMMC) 2.0 is the DoD's framework for safeguarding controlled unclassified information across the defense industrial base."
+    },
+    {
+      "id": 2,
+      "question": "How does Microsoft 365 security impact compliance?",
+      "answer": "Microsoft 365 security helps organizations meet compliance requirements by protecting data, enforcing policies, and supporting regulatory standards."
+    },
+    {
+      "id": 3,
+      "question": "How long does readiness take?",
+      "answer": "Readiness timelines vary, but most organizations can achieve readiness within a few weeks to a few months, depending on their current security posture and requirements."
+    },
+    {
+      "id": 4,
+      "question": "What documentation is required?",
+      "answer": "Yes, Spartan can help organizations prepare for audits by assessing current controls, identifying gaps, developing required documentation, implementing remediation plans, and providing guidance throughout the audit readiness process."
+    },
+    {
+      "id": 5,
+      "question": "Can Spartan prepare us for audits?",
+      "answer": "Yes, Spartan can help prepare your organization for audits by guiding compliance efforts, documentation, and readiness activities."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "approach_sec_heading": "From assessment to audit readiness in 8-12 weeks.",
+    "approach_sec_paragraph": "A four - stage program with weekly executive checkpoints.",
+    "approach_sec_content": [
+      {
+        "week": "01",
+        "title": "Strategic Assessment",
+        "description": "Scope, gap analysis and contract risk profile."
+      },
+      {
+        "week": "02",
+        "title": "Architecture & Plan",
+        "description": "SSP, POA&M and remediation roadmap signed off."
+      },
+      {
+        "week": "03",
+        "title": "Implementation",
+        "description": "Controls deployed, evidence captured, operations stood up."
+      },
+      {
+        "week": "04",
+        "title": "Audit Readiness",
+        "description": "Mock assessment, evidence package, executive sign-off."
+      }
+    ],
+    "created_at": null,
+    "updated_at": "2026-06-30T10:11:58.000000Z"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "cmmc_heading": "From Scoping through C3PAO Handoff in8 to 12 weeks.",
+    "cmmc_paragraph": "A four-stage program with weekly executive checkpoints - documentation, control implementation\r\nand evidence preparation aligned to assessor evaluation standards.",
+    "cmmc_content": [
+      {
+        "week": "01",
+        "title": "Scoping & Gap Analysis",
+        "description": "CUI boundary, contract risk profile, baseline scoring."
+      },
+      {
+        "week": "02",
+        "title": "Architecture & Plan",
+        "description": "SSP, POA&M and remediation roadmap signed off."
+      },
+      {
+        "week": "03",
+        "title": "Implementation",
+        "description": "Controls deployed, evidence captured, operations stood up."
+      },
+      {
+        "week": "04",
+        "title": "Audit Readiness",
+        "description": "Mock assessment, evidence package, executive sign-off."
+      }
+    ],
+    "created_at": null,
+    "updated_at": "2026-06-30T10:07:34.000000Z"
+  }
+}

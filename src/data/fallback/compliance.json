@@ -1,0 +1,36 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "serviceline_sec_heading": "Six services. One delivery program.",
+    "serviceline_sec_paragraph": "Tailored to your contract portfolio and starting maturity.",
+    "serviceline_sec_content": [
+      {
+        "title": "CMMC 2.0 Readiness",
+        "description": "Gap analysis, scoping, and Level 2 preparation aligned to C3PAO assessment."
+      },
+      {
+        "title": "NIST 800-171 Implementation",
+        "description": "All 110 controls implemented with traceable evidence and SSP."
+      },
+      {
+        "title": "POA&M Remediation",
+        "description": "Prioritized remediation roadmap with measurable closure milestones."
+      },
+      {
+        "title": "Security Operations",
+        "description": "Continuous monitoring, IR planning, and assessor-ready reporting."
+      },
+      {
+        "title": "Contract Risk Advisory",
+        "description": "Pre-bid compliance posture review for DFARS and FedRAMP work."
+      },
+      {
+        "title": "Audit Defense",
+        "description": "On-site assessor support, evidence presentation, and finding response."
+      }
+    ],
+    "created_at": null,
+    "updated_at": "2026-06-30T10:10:02.000000Z"
+  }
+}

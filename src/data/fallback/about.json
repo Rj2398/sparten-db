@@ -1,0 +1,97 @@
+{
+  "success": true,
+  "data": {
+    "about": {
+      "heading": "About Spartan Cyber Security",
+      "paragraph": [
+        "An executive advisory firm specializing in cybersecurity governance, regulatory alignment and defensible operational execution for organizations operating in regulated and high-risk environments."
+      ]
+    },
+    "company": {
+      "heading": "A Senior Advisory firm Built for Regulated, high-risk environments.",
+      "paragraph": [
+        "Spartan Cyber Security LLC is an executive advisory firm led by senior leaders with backgrounds spanning military command, federal prosecution, cyber operations and enterprise compliance execution.",
+        "Our work centers on ensuring that cybersecurity programs are structured to withstand contractual, regulatory and third-party assessment scrutiny - from CMMC 2.0 certification to NIST SP 800-171 alignment, ISO/IEC 27001 readiness and board-level governance reporting.",
+        "Spartan is headquartered to serve federal contractors, defense industrial base organizations and regulated enterprises navigating Department of Defense enforcement, executive risk exposure and evolving compliance obligations."
+      ]
+    },
+    "leadership": {
+      "heading": "Principals from Military Command, Federal Prosecution & Cyber Operations.",
+      "paragraph": "Spartan's bench is composed exclusively of senior practitioners with operational\r\ntrack records in the environments we advise.",
+      "content": [
+        {
+          "title": "Cyber Operations",
+          "description": "Decades of military and\r\nfederal cyber defense leadership."
+        },
+        {
+          "title": "Federal Prosecution",
+          "description": "Investigative and litigation experience across cybercrime and national security."
+        },
+        {
+          "title": "Executive Governance",
+          "description": "Board-level advisory across regulated and high-risk industries."
+        },
+        {
+          "title": "Compliance Execution",
+          "description": "CMMC 2.0, NIST SP 800-171, and ISO/IEC 27001 readiness delivery."
+        }
+      ],
+      "cards": [
+        {
+          "rank": "FOUNDER AND PRESIDENT",
+          "title": "Brigadier General (Ret.) Raphael Warren - MS, CIS",
+          "description": "Brigadier General (Ret.) Raphael Warren is an\r\nexecutive cybersecurity governance advisor,\r\nretired senior military officer and former\r\nfederal agent with more than three decades of\r\nexperience in cybersecurity leadership,\r\nfederal operations and executive risk\r\nmanagement.",
+          "image": "uploads/1781677015_0.jpg"
+        },
+        {
+          "rank": "Vice President, Operations",
+          "title": "Lieutenant Colonel (Ret.) Tyrone Finch - BS",
+          "description": "Lieutenant Colonel (Ret.) Tyrone Finch holds multiple cybersecurity certifications and brings Extensive experience in cybersecurity compliance, operational execution, ISO 27001, NIST SP 800-171, and CMMC implementation and readiness activities.",
+          "image": "uploads/1781773057_1.jpg"
+        },
+        {
+          "rank": "Vice President, Legal",
+          "title": "Colonel (Ret.) Joe M. Romero - JD",
+          "description": "Colonel (Ret.) Joe M. Romero is a former federal prosecutor and former assistant United States attorney with Extensive experience in cybersecurity law, federal investigations, executive protection, legal strategy, corporate governance, and executive risk management.",
+          "image": "uploads/1781773057_2.jpg"
+        }
+      ]
+    },
+    "spartan": {
+      "heading": "Why organizations engage Spartan.",
+      "paragraph": [
+        "Spartan exists for executives who cannot afford a failed assessment, a regulatory referral\r\nor a cybersecurity program that collapses under scrutiny."
+      ],
+      "data": [
+        {
+          "title": "Principal-Led Engagements",
+          "description": "Every engagement is led directly by senior principals - not delegated to junior staff. Executives work with the people who own the outcome."
+        },
+        {
+          "title": "Defensible by Design",
+          "description": "Programs are built to withstand contracting officer review, third-party assessment, regulatory inquiry, and litigation discovery."
+        },
+        {
+          "title": "Legal & Regulatory Fluency",
+          "description": "Advisory recommendations are shaped by federal enforcement experience, not theoretical compliance posture."
+        },
+        {
+          "title": "Mission-Aligned Execution",
+          "description": "We translate regulatory frameworks into operational processes that match how your organization actually functions."
+        },
+        {
+          "title": "Confidential & Discreet",
+          "description": "Sensitive engagements are handled with the operational discretion expected of senior military and federal practitioners.."
+        },
+        {
+          "title": "Senior-Only Bench",
+          "description": "Retired flag officers, federal prosecutors and field-grade cyber leaders - no offshore handoffs or boilerplate deliverables."
+        }
+      ]
+    },
+    "work": {
+      "heading": "Engage Spartan's principal-led advisory team.",
+      "paragraph": "A confidential working session with senior leadership to scope your governance, compliance and assessment posture."
+    }
+  }
+}
